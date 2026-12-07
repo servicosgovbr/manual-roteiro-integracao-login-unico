@@ -30,7 +30,7 @@ author = u'Higo'
 # The short X.Y version
 version = u''
 # The full version, including alpha/beta/rc tags
-release = u'Ultima atualização: 30/10/2025'
+release = u'Ultima atualização: 07/12/2026'
 
 
 # -- General configuration ---------------------------------------------------
