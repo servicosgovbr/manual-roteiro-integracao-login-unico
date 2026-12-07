@@ -5,11 +5,11 @@ As credenciais para acesso aos ambientes de homologação/teste e produção do 
 
 Clicar no botão Iniciar e siga os passos apresentados pelo sistema.
 
-**Conforme a** `PORTARIA SGD/MGI Nº 7.076, DE 2 DE OUTUBRO DE 2024`_, **e a** `PORTARIA SGD/MGI Nº 11.229, DE 12 DE DEZEMBRO DE 2025`_, **o órgão responsável pelo serviço deve adotar medidas de gestão de risco para a segurança dos dados do cidadão e realizar análise de riscos.**
+**Conforme a** `PORTARIA SGD/MGI Nº 7.076, DE 2 DE OUTUBRO DE 2024`_, **e a** `PORTARIA SGD/MGI Nº 11.229, DE 12 DE DEZEMBRO DE 2025`_, **o órgão responsável pelo serviço deve adotar medidas de gestão de risco para a segurança dos dados do cidadão (art. 7º, III, da Portaria SGD/MGI nº 7.076) e realizar análise de riscos.**
 
 **Nessa análise, cabe ao órgão definir o nível mínimo de Conta gov.br exigido para cada serviço digital integrado à Plataforma gov.br, bem como se haverá exigência de 2FA.** Os responsáveis pelo desenvolvimento devem seguir as diretrizes definidas pelo Gestor do Serviço, conforme as orientações da página `Identidade Digital para Gestores Públicos`_.
 
-**Para a disponibilização das credenciais de produção, é imprescindível que o sistema a ser integrado esteja hospedado em um domínio oficial de governo (ex.: gov.br, mil.br, edu.br, jus.br, leg.br, def.br, mp.br, tc.br, etc), conforme preconiza o art. 3º da** `PORTARIA SGD/MGI Nº 7.076, DE 2 DE OUTUBRO DE 2024`_, preferenciamente utilizando o protocolo HTTPS.
+**Para a disponibilização das credenciais de produção, é imprescindível que o sistema a ser integrado esteja hospedado em um domínio oficial de governo (ex.: gov.br, mil.br, edu.br, jus.br, leg.br, def.br, mp.br, tc.br, etc.), conforme o art. 3º da** `PORTARIA SGD/MGI Nº 7.076, DE 2 DE OUTUBRO DE 2024`_, **e que utilize o protocolo HTTPS em produção.**
 
 Prazos para envio das credenciais para integração:
 
