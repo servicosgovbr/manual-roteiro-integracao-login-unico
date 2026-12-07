@@ -187,9 +187,12 @@ De posse das informações do json anterior, a aplicação consumidora está hab
 
 Passo 9
 -------
+
+Neste momento, com as informações do ACCESS_TOKEN e do ID_TOKEN, já é possível conhecer o nível da conta que se autenticou no seu sistema, se ela utilizou 2FA e qual o método de autenticação utilizado. Essas informações podem ser usadas na integração que está sendo realizada, obedecendo às definições do gestor responsável pelo serviço integrado à Plataforma gov.br, com base na análise de riscos prevista nos incisos I e II do art. 7º da `PORTARIA SGD/MGI Nº 11.229, DE 12 DE DEZEMBRO DE 2025`_.
+
 A utilização das informações do **ACCESS_TOKEN** e **ID_TOKEN** ocorrerá ao extrair do JSON codificado os seguintes parâmetros: 
 
-**Parâmetors do JSON do ACCESS_TOKEN**
+**Parâmetros do JSON do ACCESS_TOKEN**
 
 =======================  ======================================================================
 **Parâmetro**  	         **Descrição**
@@ -234,7 +237,7 @@ A utilização das informações do **ACCESS_TOKEN** e **ID_TOKEN** ocorrerá ao
 4. **app**: Acesso por QR_CODE do aplicativo gov.br (**app_qrcode**)
 5. **mfa**: Acesso sobre segundo fator de autenticação (**otp**). Aparecerá caso a conta do cidadão esteja com segundo fator de autenticação ativado, e **OTP_OFFLINE** significa que o código foi gerado no aplicativo vinculado a conta do cidadão.
 
-**Parâmetors do JSON do ID_TOKEN**
+**Parâmetros do JSON do ID_TOKEN**
 
 =========================  ======================================================================
 **Parâmetro**  	           **Descrição**
@@ -755,6 +758,7 @@ Os acessos aos serviços do Login Único ocorrem por meio de chamadas de URLs e 
 .. _`Documento verificar Código de Compensação dos Bancos` : arquivos/TabelaBacen.pdf
 .. _`administrar as chaves PGP para credenciais do Login Único`: chavepgp.html
 .. _`RFC PKCE`: https://datatracker.ietf.org/doc/html/rfc7636
+.. _`PORTARIA SGD/MGI Nº 11.229, DE 12 DE DEZEMBRO DE 2025`: https://www.in.gov.br/en/web/dou/-/portaria-sgd/mgi-n-11.229-de-12-de-dezembro-de-2025-675504520
 .. _`Passo 3`: iniciarintegracao.html#passo-3
 .. _`Ajuda para geração do code_challenge`: https://tonyxu-io.github.io/pkce-generator/
 .. _`Credencial de Teste para Login Único`: solicitacaocredencialprocesso.html
