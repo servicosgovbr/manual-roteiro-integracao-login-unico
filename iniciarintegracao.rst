@@ -491,12 +491,17 @@ Exemplo 2 de **execução** no front end em javascript
 Orientações para homologação do serviço integrado
 +++++++++++++++++++++++++++++++++++++++++++++++++
 
-A homologação será realizada através da demonstração por vídeo anexado ao processo, do fluxo abaixo:
-- o procedimento de login, com o botão de redirecionamento para autenticação com o texto “Entrar com o GOV.BR”;
-- o redirecionamento para o serviço, e
-- e o procedimento de logout.
-Importante salientar que a barra de endereços do navegador deve estar visível durante todo o processo.
+A homologação do serviço integrado será realizada por vídeo anexado ao processo, que demonstre o correto funcionamento dos fluxos abaixo:
 
+1. Tela da aplicação cliente, com o botão de redirecionamento para autenticação com o texto “Entrar com gov.br”;
+
+2. Fluxo completo do login do usuário, preferencialmente utilizando CPF e senha, exceto em casos que a aplicação cliente exija outra forma de acesso.
+
+3. O redirecionamento para a área logada do serviço integrado, (redirect_uri);
+
+4. Fluxo completo de logout, com redirecionamento para a área externa do serviço integrado, (post_logout_redirect_uri).
+
+Atenção: Em serviços web, durante todo o processo, é obrigatório que a barra de enderços do navegador fique visível, de forma possam ser lidas as URLs.
 
 Sequência Visual Passos Autenticação
 ++++++++++++++++++++++++++++++++++++
