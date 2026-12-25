@@ -13,7 +13,7 @@ Tabela de conteúdos
 -------------------
 
    * [Sobre](#sobre)
-   * [Tabela de conteúdos](tabela-de-conteudos)
+   * [Tabela de conteúdos](#tabela-de-conteudos)
    * [Instalação](#instalação)
       * [Rodando localmente](#rodando-localmente) 
    * [Como contribuir](#como-contribuir)
@@ -47,7 +47,7 @@ $ pip install -r requirements.txt
 # Execute a aplicação em modo de desenvolvimento
 $ sphinx-autobuild . _build
 
-# O servidor inciará na porta:8000 - acesse <http://localhost:8000>
+# O servidor iniciará na porta 8000 - acesse <http://localhost:8000>
 $ xdg-open http://localhost:8000
 ```
 
